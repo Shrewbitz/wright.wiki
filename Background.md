@@ -2,7 +2,7 @@
 
 Wright is a web app that lets people study English and eventually other languages by creating sentences out of a given set of words. The premise being that this will help users learn new words and sentence structure. A translated version of the sentence will appear for guidance.  When the words are arranged in the correct order of the sentence a new sentence puzzle will load. 
 
-#Functionality & MVP
+# Functionality & MVP
 
 - import a sentence
 - get a translation of the sentence from google translate
@@ -36,7 +36,7 @@ I have a list of 1.3 million English sentences in a .tsv file from taboeta. I wi
 - assign a word to each div.
 - build a sentence correct check.
 
-Day 4:
+### Day 4:
 - add translated sentence to the page.
 - add language options.
 - add progress bar.
